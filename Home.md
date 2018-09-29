@@ -1,5 +1,4 @@
-
-##
+## # thoughts of "forcomp"
 
     1. /** Converts a sentence into its character occurrence list. */
    def sentenceOccurrences(s: Sentence): Occurrences 
